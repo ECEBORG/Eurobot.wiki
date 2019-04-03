@@ -15,7 +15,7 @@
      * [3D Printing](https://github.com/ECEBORG/Eurobot/wiki/%5BT-MAKE-2%5D-3D-Printing)
      * [CNC Extrusion](https://github.com/ECEBORG/Eurobot/wiki/%5BT-MAKE-3%5D-CNC-extrusion)
      * [Tools 101]
- * [Articles]
+ * [Articles]  
     *[Type of motors]
     *[Type of sensors]
     *[Choice of microcontroller]
