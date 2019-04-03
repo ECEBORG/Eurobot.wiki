@@ -18,7 +18,7 @@ We chose to use CAN to communicate with the ODrive. The stm32 will send orders t
 
 As ODrive is in opensource, most of the features are developed by the community. We used a firmware that implemented a simple CAN protocol. You can find the project [here](https://github.com/Wetmelon/ODrive/tree/feature/CAN/Firmware) 
 
-### Flash the firmware that implemented CAN module
+### Flash the firmware that implemented the CAN module
 Once you downloaded the project, you have to generate the .elf file to flash it on the ODrive. To do that, simply type make in the folder that contains the Makefile. 
 
 And to make things easier we bought a ST-link to flash the firmware. Just connect it to the ODrive and the computer and follow the [instructions](https://docs.odriverobotics.com/odrivetool.html#flashing-with-an-stlink) of the official documentation.
