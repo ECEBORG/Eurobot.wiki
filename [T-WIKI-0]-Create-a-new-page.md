@@ -11,7 +11,7 @@ _ex: T ELEC 1_
 ### Write an article for the Eceborg Eurobot platform:
 An article is a presentation of something.
 Either an interesting technology, an event or any other thing related to the project.
-It's structure is up to you.
+Its structure is up to you.
 
 ### Write a tutorial for the Eceborg Eurobot platform:
 
