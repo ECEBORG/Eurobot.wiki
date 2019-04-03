@@ -26,4 +26,4 @@ And to make things easier we bought a ST-link to flash the firmware. Just connec
 ### Communication between ODrive and stm32 with CAN
 Explain code once it works
 
-## Conclusion
+## Conclusion:
