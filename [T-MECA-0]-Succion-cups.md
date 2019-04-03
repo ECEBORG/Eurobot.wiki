@@ -11,9 +11,11 @@ Notre problématique était de déplacer des palets de hoquets d’un point A à
 
 # Schema:
 Ce schéma présente le montage global des éléments entre eux. Le montage suppose que la pompe est branchée en 12V continuellement, la solenoid est branchée en 12V grâce au montage ci-dessous et contrôlée par le microcontrôleur, et enfin en bout de montage est fixé la ventouse.
+
 [Schema Pneumatique]
 
 Ce schéma est utile pour contrôler n’importe quel élément à l’aide d’un microcontrôleur ne délivrant pas la tension nécessaire au bon fonctionnement de cet élément. Ici l’élément est une pompe, mais cela peut être aussi bien une solenoid. Ce schéma comprend un transistor, élément central du montage, qui doit répondre aux contraintes de puissance P = V x I imposées par l’élément à mettre en route. Une référence possible de transistor est le TIP120.
+
 [Schema Electronique]
 
 # Tips:
