@@ -8,5 +8,9 @@
    * [ODrive](https://github.com/ECEBORG/Eurobot/wiki/%5BT-MOTOR-0%5D-ODrive)
    * [Environment](https://github.com/ECEBORG/Eurobot/wiki/%5BT-DEV-0%5D-Environment-installation-for-cross-compilation)
  * [Articles]
+ * [Ressources]
+   * [Cloud]
+   * [Other Repositories]
+   * [Youtube Channels]
  * [Miscellaneous]
    * [How to add an article or a tutorial](https://github.com/ECEBORG/Eurobot/wiki/%5BT-WIKI-0%5D-Create-a-new-page)
