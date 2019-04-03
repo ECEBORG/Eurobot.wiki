@@ -1,3 +1,23 @@
+**Title Format** `[<T or A> <Cat> <number>]`
+
+**T:** Tutorial  
+**A:** Article  
+**Cat:** CODE/ELEC/MECA/TOOL/MAKE/ETC  
+**number:**
+
+_ex: T ELEC 1_
+
+
+### Write an article for the Eceborg Eurobot platform:
+An article is a presentation of something.
+Either an interesting technology, an event or any other thing related to the project.
+It's structure is up to you.
+
+### Write a tutorial for the Eceborg Eurobot platform:
+
+A tutorial should be clear, contain images and examples and **must follow the following structure**:
+
+
 ## Objective:
 In this section you have to define the objectives of the tutorial and clearly expose the problematic you are going to tackle.
 
