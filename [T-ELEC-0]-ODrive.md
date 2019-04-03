@@ -25,6 +25,7 @@ Once you downloaded the project, you have to generate the .elf file to flash it 
 We encountered several problems for this task, the main one is that we had to install tup and libfuse-dev. To install tup, you can check this [tutorial](http://gittup.org/tup/getting_started.html).
 
 And to make things easier we bought a ST-link to flash the firmware. Just connect it to the ODrive and the computer and follow the [instructions](https://docs.odriverobotics.com/odrivetool.html#flashing-with-an-stlink) of the official documentation.
+### Setup the electrical circuit
 
 ### Communication between ODrive and stm32 with CAN
 Explain code once it works
