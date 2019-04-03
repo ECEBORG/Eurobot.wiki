@@ -11,6 +11,10 @@
      * [ODrive](https://github.com/ECEBORG/Eurobot/wiki/%5BT-ELEC-0%5D-ODrive)
    * [MAKE]
      * [3D Modeling](https://github.com/ECEBORG/Eurobot/wiki/%5BT-MAKE-0%5D-3D-Modelisation-on-Solidworks)
+     * [Laser cutting](https://github.com/ECEBORG/Eurobot/wiki/%5BT-MAKE-1%5D-Laser-cutting)
+     * [3D Printing](https://github.com/ECEBORG/Eurobot/wiki/%5BT-MAKE-2%5D-3D-Printing)
+     * [CNC Extrusion](https://github.com/ECEBORG/Eurobot/wiki/%5BT-MAKE-3%5D-CNC-extrusion)
+     * [Hardware Tools 101]
  * [Articles]
  * [Ressources]
    * [Cloud]
