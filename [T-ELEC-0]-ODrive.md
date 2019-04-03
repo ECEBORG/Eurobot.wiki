@@ -29,10 +29,8 @@ And to make things easier we bought a ST-link to flash the firmware. Just connec
 
 ### Communication between ODrive and stm32 with CAN
 Explain code once it works
-`#include "mbed.h"
-
-#if defined (DEVICE_CAN) || defined(DOXYGEN_ONLY)
-
+`
+#include "mbed.h"
 Ticker ticker;
 DigitalOut led1(LED1);
 DigitalOut led2(LED2);
@@ -66,12 +64,7 @@ int main() {
         } 
         wait(0.2);
     }
-}
-
-#else
-  #error CAN NOT SUPPORTED
-  
-#endif`
+}`
 
 ## Conclusion:
 ## Tips:
