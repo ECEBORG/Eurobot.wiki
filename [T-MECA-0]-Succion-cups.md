@@ -7,7 +7,24 @@ Un système pneumatique en robotique peut être une bonne solution pour déplace
 
 Notre problématique était de déplacer des palets de hoquets d’un point A à un point B. Les palets sont assez lourd et grand mais relativement fin. Dans notre cas, nous voulions nous pencher plus simplement sur un système pneumatique qui se voit souvent dans la compétition Eurobot pour saisir des éléments de jeu.
 
-# Steps:
+# Components:
+Ventouse :
+
+La ventouse est l’élément principal de notre système. C’est elle qui va être en contact direct avec la surface de l’objet à déplacer. Il existe différents type de ventouse (à soufflets, …). Il est important que celle-ci possède un filtre à son entrée pour protéger le système. La surface d’adhésion doit être la plus grande possible pour ainsi avoir une bonne prise et un maintien correct de l’objet. Il est important que la ventouse soit propre pour garantir une étanchéité parfaite et donc un maintien optimal.
+
+Pompe :
+
+La pompe est le second élément le plus important du système. Elle a pour but de dépressuriser le système pneumatique afin de créer un vide et donc la succion de la ventouse sur l’objet à soulever. Il est important de connaître le voltage de la pompe, si c’est une pompe à vide (capable d’aspirer l’air résiduel du système).
+
+Electrovannes :
+
+Les électrovannes ne sont pas nécessaires au système. En effet, nous avons décidé de les écarter de notre projet car c’était une source de plus à alimenter et à contrôler, donc une source d’erreur possible en plus.
+Elle peuvent être utilise pour remplir le système d’air et donc arrêter net la succion de la ventouse sur l’objet. Il est intéressant de contrôler celle-ci avec le microcontrôleur en permanence.
+
+Connexions et tuyaux :
+
+Nous utilisons des tuyaux pneumatiques de la marque Parker de diamètre 3mm. Il est important pour le système qu’il n’y ait aucune fuite pour assurer une étanchéité maximale et un maintien de l’objet correct. Il faut utiliser des raccords pour relier les différents éléments et vérifier les diamètres extérieurs et intérieurs des différents éléments. Pour solidifier l’étanchéité, il est possible de chauffer les tubes en plastiques pour qu’ils collent au raccord. Il est aussi possible d’apposer des colliers de serrage pour renforcer l’imbrication des éléments.
+
 
 # Schema:
 Ce schéma présente le montage global des éléments entre eux. Le montage suppose que la pompe est branchée en 12V continuellement, la solenoid est branchée en 12V grâce au montage ci-dessous et contrôlée par le microcontrôleur, et enfin en bout de montage est fixé la ventouse.
