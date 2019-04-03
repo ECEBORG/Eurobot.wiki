@@ -13,7 +13,7 @@ The ODrive Tool is the accompanying PC program for the ODrive. It’s main purpo
 
 We followed the instructions on the official ODrive documentation that you can find [here](https://docs.odriverobotics.com/#downloading-and-installing-tools). Make sure that you follow the instructions correctly. 
 The problem we encountered is that we had several python version installed. You need to only have the version specified.
-## CAN module
+### CAN module
 We chose to use CAN to communicate with the ODrive. The stm32 will send orders to the ODrive to controll the motors.
 
 As ODrive is in opensource, most of the features are developed by the community. We used a firmware that implemented a simple CAN protocol. You can find the project [here](https://github.com/Wetmelon/ODrive/tree/feature/CAN/Firmware) 
@@ -25,3 +25,5 @@ And to make things easier we bought a ST-link to flash the firmware. Just connec
 
 ### Communication between ODrive and stm32 with CAN
 Explain code once it works
+
+## Conclusion
