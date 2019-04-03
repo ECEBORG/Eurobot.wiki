@@ -45,9 +45,8 @@ Il préférable de toujours mettre une résistance entre le montage et la broche
 Il est important de vérifier les voltages ainsi que l’ampérage admis par les éléments utilisés dans leur datasheet respectives et ne pas dépasser les seuils conseillés. 
 
 # References:
-[Pompe](https://www.robotshop.com/eu/fr/pompe-air-12v-sfe.html)
-        http://ph.parker.com/us/12051/en/cts-micro-diaphragm-pump/e129-12-120
+[Pompe](http://ph.parker.com/us/12051/en/cts-micro-diaphragm-pump/e129-12-120)
 
-Ventouse : https://www.piab.com/Products/suction-cups/shape/flat-concave/fc---flat-concave-20-150-mm/0103706/#specs
+[Ventouse](https://www.piab.com/Products/suction-cups/shape/flat-concave/fc---flat-concave-20-150-mm/0103706/#specs)
 
-Tuyau : https://www.orexad.com/fr/tube-polyurethane-flexible-25m-ur25/p-G1619008569
+[Tuyau](https://www.orexad.com/fr/tube-polyurethane-flexible-25m-ur25/p-G1619008569)
