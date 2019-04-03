@@ -28,43 +28,8 @@ And to make things easier we bought a ST-link to flash the firmware. Just connec
 ### Setup the electrical circuit
 
 ### Communication between ODrive and stm32 with CAN
-Explain code once it works
-`
-#include "mbed.h"
-Ticker ticker;
-DigitalOut led1(LED1);
-DigitalOut led2(LED2);
-/** The constructor takes in RX, and TX pin respectively.
-  * These pins, for this example, are defined in mbed_app.json
-  */
-CAN can(PD_0, PD_1);
-CAN can2(MBED_CONF_APP_CAN2_RD, MBED_CONF_APP_CAN2_TD);
-char counter = 0;
-Serial              pc(SERIAL_TX, SERIAL_RX, 115200);
-void send() {
-    pc.printf("send()\n");
-    if(can.write(CANMessage(1337, &counter, 1))) {
-        pc.printf("wloop()\n");
-        //counter++;
-        pc.printf("Message sent: %d\n", counter);
-    } 
-    led1 = !led1;
-}
+You can download the code that deals with the communication between the ODrive and the stm32.
 
-int main() {
-    can.frequency(250000);
-    pc.printf("main()\n");
-    ticker.attach(&send, 1);
-    CANMessage msg;
-    while(1) {
-        pc.printf("loop()\n");
-        if(can1.read(msg)) {
-            pc.printf("Message received: %d\n", msg.data[0]);
-            led2 = !led2;
-        } 
-        wait(0.2);
-    }
-}`
 
 ## Conclusion:
 ## Tips:
