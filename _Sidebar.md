@@ -9,4 +9,4 @@
    * [Environment](https://github.com/ECEBORG/Eurobot/wiki/%5BT-DEV-0%5D-Environment-installation-for-cross-compilation)
  * [Articles]
  * [Miscellaneous]
-   * [How to add an article or a tutorial] (https://github.com/ECEBORG/Eurobot/wiki/%5BT-WIKI-0%5D-Create-a-new-page)
+   * [How to add an article or a tutorial](https://github.com/ECEBORG/Eurobot/wiki/%5BT-WIKI-0%5D-Create-a-new-page)
