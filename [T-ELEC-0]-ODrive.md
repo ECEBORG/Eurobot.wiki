@@ -3,7 +3,9 @@
 We chose to use brushless motors that are cheap and powerful but it is difficult to control them. That's why we need an ODrive which is a high performance motor control. It can also control the encoders.
 
 ## Requirements:
-We used the ODrive Version 3.5 48V. You can visit the [official website](https://odriverobotics.com/) for more information about the board ans its features. You will also need a Stm32 to communicate with the ODrive.
+We used the ODrive Version 3.5 48V. You can visit the [official website](https://odriverobotics.com/) for more information about the board ans its features.
+You will also need a Stm32 to communicate with the ODrive.
+And a CAN transceiver: the MCP2551.
 
 ![ODrive](https://static1.squarespace.com/static/58aff26de4fcb53b5efd2f02/t/5c2c558bcd836676a1bfbcb3/1546546041643/?format=1500w)
 
