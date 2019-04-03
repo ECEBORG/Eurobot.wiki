@@ -16,6 +16,7 @@ It's structure is up to you.
 ### Write a tutorial for the Eceborg Eurobot platform:
 
 **You should read first:** [https://help.github.com/articles/about-github-wikis/](https://help.github.com/articles/about-github-wikis/)  
+
 A tutorial should be clear, contain images and examples and **must follow the following structure**:
 
 
