@@ -2,7 +2,7 @@
  * [History]
  * [Tutorials]
    * [TOOL]
-     * [Setting the environment.](https://github.com/ECEBORG/Eurobot/wiki/%5BT-DEV-0%5D-Environment-installation-for-cross-compilation)
+     * [Setting the environment.](https://github.com/ECEBORG/Eurobot/wiki/%5BT-TOOL-0%5D-Environment-installation-for-cross-compilation)
    * [MECA]
      * [Succion cup](https://github.com/ECEBORG/Eurobot/wiki/%5BT-MECA-0%5D-Succion-cups)
    * [CODE]
