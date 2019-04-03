@@ -8,7 +8,7 @@
    * [CODE]
      * [Asservissement](https://github.com/ECEBORG/Eurobot/wiki/%5BT-CODE-0%5D-Asservissement)
    * [ELEC]
-     * [ODrive](https://github.com/ECEBORG/Eurobot/wiki/%5BT-MOTOR-0%5D-ODrive)
+     * [ODrive](https://github.com/ECEBORG/Eurobot/wiki/%5BT-ELEC-0%5D-ODrive)
    * [MAKE]
      * [3D Modeling](https://github.com/ECEBORG/Eurobot/wiki/%5BT-MAKE-0%5D-3D-Modelisation-on-Solidworks)
  * [Articles]
