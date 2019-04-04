@@ -26,6 +26,7 @@ We encountered several problems for this task, the main one is that we had to in
 
 And to make things easier we bought a ST-link to flash the firmware. Just connect it to the ODrive and the computer and follow the [instructions](https://docs.odriverobotics.com/odrivetool.html#flashing-with-an-stlink) of the official documentation.
 ### Setup the electrical circuit
+The circuit to build a CAN transceiver circuit using an MCP2551 chip is shown below.  
 ![MCP2551 pinout](http://www.learningaboutelectronics.com/images/MCP2551-CAN-transceiver-circuit.png)
 ![breadboard circuit](http://www.learningaboutelectronics.com/images/MCP2551-CAN-transceiver-breadboard-circuit.png)
 
@@ -36,3 +37,4 @@ You can download the code that deals with the communication between the ODrive a
 ## Conclusion:
 ## Tips:
 ## References:
+http://www.learningaboutelectronics.com/Articles/MCP2551-CAN-transceiver-circuit.php
