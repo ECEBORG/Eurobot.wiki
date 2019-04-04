@@ -32,9 +32,17 @@ The circuit to build a CAN transceiver circuit using an MCP2551 chip is shown be
 
 ### Communication between ODrive and stm32 with CAN
 You can download the code that deals with the communication between the ODrive and the stm32.
+The tricky part is the payload we send. 
+  ``char payload[4];
+  payload[0]=(uint32_t)100000;
+  payload[1]=(uint32_t)100000 >> 8;
+  payload[2]=(uint32_t)100000 >> 16;
+  payload[3]=(uint32_t)100000 >> 24;``
 
 
 ## Conclusion:
 ## Tips:
+The firmware version we used may not be the latest one since the project is still in development check the git on the references to download the latest version.
 ## References:
+https://discourse.odriverobotics.com/t/can-interface-available-for-testing/1448
 http://www.learningaboutelectronics.com/Articles/MCP2551-CAN-transceiver-circuit.php
