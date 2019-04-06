@@ -35,6 +35,9 @@ You can download the code that deals with the communication between the ODrive a
 To understand this part of the code we'll explain a simple code that we used to send orders from our stm32.
 Take a code example from mbed [here](https://ide.mbed.com/compiler). You will need to sign up if you didn't.
 
+You should create a CANMessage: `CANMessage (int _id, const char *_data, char _len)`
+
+Where id is the message id, data is a pointer to your payload and len the length of data in bytes.
 
 The tricky part is the payload we send. 
 
