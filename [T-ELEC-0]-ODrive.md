@@ -33,10 +33,12 @@ The circuit to build a CAN transceiver circuit using an MCP2551 chip is shown be
 ### Communication between ODrive and stm32 with CAN
 You can download the code that deals with the communication between the ODrive and the stm32.
 To understand this part of the code we'll explain a simple code that we used to send orders from our stm32.
-Take a code example from mbed [here](https://ide.mbed.com/compiler). You will need to sign up if you didn't. 
+Take a code example from mbed [here](https://ide.mbed.com/compiler). You will need to sign up if you didn't.
+
+
 The tricky part is the payload we send. 
 
-In this example we created 
+For example if you want to send the order:  
   ``char payload[4];``
 
 
