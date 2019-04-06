@@ -38,19 +38,16 @@ Take a code example from mbed [here](https://ide.mbed.com/compiler). You will ne
 
 The tricky part is the payload we send. 
 
-For example if you want to send the order:  
+For example if you want to send the order Move To Pos 1000, the payload should be as followed:  
   ``char payload[4];``
 
+  ``payload[0]=(uint32_t)1000;``
 
-  ``payload[0]=(uint32_t)100000;``
+  ``payload[1]=(uint32_t)1000>> 8;``
 
+  ``payload[2]=(uint32_t)1000>> 16;``
 
-  ``payload[1]=(uint32_t)100000 >> 8;``
-
-
-  ``payload[2]=(uint32_t)100000 >> 16;``
-
-  ``payload[3]=(uint32_t)100000 >> 24;``
+  ``payload[3]=(uint32_t)1000>> 24;``
 
 
 ## Conclusion:
