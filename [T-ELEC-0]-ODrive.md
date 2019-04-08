@@ -58,6 +58,9 @@ For example if you want to send the order Move To Pos 1000 knowing that the node
 And the creation of the CAN message: `CANMessage(0x23B,payload,4)`
 
 ## Conclusion:
+When we worked on the project the CAN feature was still in development and there was no UART communication too. Make sure to check is there is new features or not that can help to communicate with the ODrive before implementing your solution.
+
+
 ## Tips:
 The firmware version we used may not be the latest one since the project is still in development check the git on the references to download the latest version.
 ## References:
