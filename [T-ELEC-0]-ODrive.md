@@ -16,7 +16,7 @@ The ODrive Tool is the accompanying PC program for the ODrive. It’s main purpo
 We followed the instructions on the official ODrive documentation that you can find [here](https://docs.odriverobotics.com/#downloading-and-installing-tools). Make sure that you follow the instructions correctly. 
 The problem we encountered is that we had several python version installed. You need to only have the version specified.
 ### Getting started 
-Follow the [Getting Started](https://docs.odriverobotics.com/) tutorial of the official webpage. Make sure to configure the motor with the correct values of your motor (pole pairs) that you should find it in the motor's datasheet. 
+Follow the [Getting Started](https://docs.odriverobotics.com/) tutorial of the official webpage. Make sure to configure the motor with the correct values of your motor (pole pairs) that you should find in the motor's datasheet. 
 
 After that, follow the [encoder calibration](https://docs.odriverobotics.com/encoders) tutorial depending or whether your encoders have an index signal or not.
 ### CAN module
