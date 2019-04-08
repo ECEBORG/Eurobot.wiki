@@ -14,11 +14,13 @@ Simply declare: `Serial pc(SERIAL_TX, SERIAL_RX, 115200);` as a global variable.
 And whenever you want to print something in your code: `pc.printf("Put your output here");`.
 
 This works like a basic printf in C.
-
-### Get the output
+### Get the output
 First, connect your stm32 and type `mbed detect` to get the port that your stm32 is connected to. It should look like /dev/ttyACM0.
 
 Then, on a new terminal type `screen <your port> 115200` and you should see the output of your code.
+
+## References:
+[To learn more about UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter)
 
 
 
