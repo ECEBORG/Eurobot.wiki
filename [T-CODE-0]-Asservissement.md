@@ -1,9 +1,10 @@
 # Asservissement
 ## Problematic
-Many factors can disturb(uneven surfaces, usury of the wheels...) the final position and angle where we want the robot to be. That's why we need some kind of "feedback" from the actual position of the robot. Which means that we tell it to move to coordinate XYZ, and then we measure the actual position (using encoders) to determine what adjustments we need to make.
+Many factors can disturb(uneven surfaces, usury of the wheels...) the final position and angle where we want the robot to be. That's why we need some kind of "feedback" from the actual position of the robot. Which means that we tell it to move to coordinate XY, and then we measure the actual position (using encoders) to determine what adjustments we need to make. For this we defined an interuption that happens with a frequency of 200Hz.It is during this interuption that the 
 
 ## Materials
-For the base of the robot we used a 2 wheels located is the middle of the robot and two external encoder.
+For the base of the robot we used 2 wheels located is the middle of the robot and two external coding wheels linked to 
+ 2 encoder. The encoder we used are AMT102 [Datasheet](https://www.cui.com/product/resource/amt10.pdf). They are modular incremental encoder that are used when the the rotary movement. they are u The coding wheels are separated from the wheels because the wheels may slip and than the measured position may be wrong.
 
 ![Représentation de la base roulante](http://cubot.fr/wp-content/uploads/2018/05/Asserv_chap1_img04.jpg)
 
