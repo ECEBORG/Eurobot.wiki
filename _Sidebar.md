@@ -8,7 +8,7 @@
    * [CODE]
      * [Asservissement](https://github.com/ECEBORG/Eurobot/wiki/%5BT-CODE-0%5D-Asservissement)
      * [ODrive](https://github.com/ECEBORG/Eurobot/wiki/%5BT-ELEC-0%5D-ODrive)
-     * [Uart]()
+     * [Uart](https://github.com/ECEBORG/Eurobot/wiki/%5BT-CODE-0%5D-UART)
    * [ELEC]
      * 
    * [MAKE]
