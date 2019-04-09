@@ -38,7 +38,7 @@ Sconsign= Srobot – (MaxD x dt)
 
 `If(dist< BrakeDist) Sconsign= Srobot – (MaxD x dt);`
 
-`Else if (Srobot<MaxS) Sconsign= Srobot – (MaxD x dt);`
+`Else if (Srobot<MaxS) Sconsign= Srobot + (MaxA x dt);`
 
 `Else Sconsign= MaxS;`
 
