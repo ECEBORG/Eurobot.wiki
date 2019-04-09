@@ -34,7 +34,7 @@ Ce schéma présente le montage global des éléments entre eux. Le montage supp
 Ce schéma est utile pour contrôler n’importe quel élément à l’aide d’un microcontrôleur ne délivrant pas la tension nécessaire au bon fonctionnement de cet élément. Ici l’élément est une pompe, mais cela peut être aussi bien une solenoid. Ce schéma comprend un transistor, élément central du montage, qui doit répondre aux contraintes de puissance P = V x I imposées par l’élément à mettre en route. Une référence possible de transistor est le TIP120.
 
 [Schema Electronique]
-![[Schema Electronique]](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiHj_Sk4MLhAhVFVhoKHRw3ArwQjRx6BAgBEAU&url=https%3A%2F%2Fopenclassrooms.com%2Ffr%2Fcourses%2F2778161-programmez-vos-premiers-montages-avec-arduino%2F3285333-le-moteur-a-courant-continu-partie-1-transistors-et-sorties-pwm&psig=AOvVaw0jVsIN1oIv9g2o1tMkeYB3&ust=1554890152085180)
+![[Schema Electronique]](https://s3-eu-west-1.amazonaws.com/sdz-upload/prod/upload/moteurNPNBatt.pnghttps://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiHj_Sk4MLhAhVFVhoKHRw3ArwQjRx6BAgBEAU&url=https%3A%2F%2Fopenclassrooms.com%2Ffr%2Fcourses%2F2778161-programmez-vos-premiers-montages-avec-arduino%2F3285333-le-moteur-a-courant-continu-partie-1-transistors-et-sorties-pwm&psig=AOvVaw0jVsIN1oIv9g2o1tMkeYB3&ust=1554890152085180)
 
 # Tips:
 Il est nécessaire d’utiliser des filtres pour protéger son système (pompe, ventouse, etc). Il est conseillé de mettre des filtres sur toutes les entrées possibles de corps étrangers ou de poussière pouvant dégrader le matériel. Il est envisageable également d’inclure dans le système un filtre entre deux portions de tuyaux. 
