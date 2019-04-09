@@ -19,7 +19,7 @@ La pompe est le second élément le plus important du système. Elle a pour but 
 Electrovannes :
 
 Les électrovannes ne sont pas nécessaires au système. En effet, nous avons décidé de les écarter de notre projet car c’était une source de plus à alimenter et à contrôler, donc une source d’erreur possible en plus.
-Elle peuvent être utilise pour remplir le système d’air et donc arrêter net la succion de la ventouse sur l’objet. Il est intéressant de contrôler celle-ci avec le microcontrôleur en permanence.
+Elles peuvent être utilisées pour remplir le système d’air et donc arrêter net la succion de la ventouse sur l’objet. Il est intéressant de contrôler celles-ci avec le microcontrôleur en permanence.
 
 Connexions et tuyaux :
 
