@@ -30,7 +30,7 @@ this calculation is done in motionCtrl in the method "DefineDistCap()". "Cap" is
  * The first one is accelerating. During this phase the speed is below the speed limit that we decide to use. It is important that the motor accelerate in a linear and slow way to limit the chance of skidding. 4 Values have to be known. The period of the asservissement loop: Dt= 1/200, The robot speed Srobot, the max speed MaxS and the maximum acceleration MaxA.
 In accelerating phase, the consign is the following:
 Sconsign = Srobot + (MaxA x Dt)
-* The second phase is the full speed phase. The robot is in this phase when it reached the max speed and the robot is not in baking phase. The Sconsign= MaxS.
+* The second phase is the full speed phase. The robot is in this phase when it reached the max speed and the robot is not in baking phase. Sconsign= MaxS.
 * The third phase is the braking phase. During this phase the robot is close to his destination and needs to slow down and stop at the required position. We need to know the Max Deceleration: MaxD to calculate the BrakeDist: BrakeDist = (Srobot²) / (2 x MaxD). 
 In braking phase, the consign is the following:
 Sconsign= Srobot – (MaxD x dt)
