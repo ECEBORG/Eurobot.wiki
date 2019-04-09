@@ -1,5 +1,5 @@
 ## Objective:
-In this section you have to define the objectives of the tutorial and clearly expose the problematic you are going to tackle.
+Cet article retrace nos choix dans la selection des moteurs utilisés pour réaliser notre bras robotisé.
 
 ## Choix du moteur:
 On recherche un poids le plus faible possible pour notre robot. De plus, nous n’avons besoin que d’un angle de 180° pour notre robot. Le moteur AX12 nécessite moins de courant pour fonctionner et possède un ratio plus important que le MX18. Chaque servo a la capacité de suivre sa vitesse, sa température, la position de son arbre, sa tension et sa charge que ce soit pour les servomoteurs AX12 ou pour les MX28. De plus, l’algorithme de contrôle PID utilisé par les MX28 pour maintenir la position de l'arbre peut être ajusté individuellement pour chaque servomoteur, ce qui vous permet de contrôler la vitesse et la puissance de la réponse du moteur. Le rapport du prix par rapport à notre besoin est bien plus important pour le AX12 que pour le MX28.
