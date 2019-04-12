@@ -14,7 +14,7 @@ We chose to use brushless motors that are cheap and powerful but it is difficult
 The ODrive Tool is the accompanying PC program for the ODrive. Its main purpose is to provide an interactive shell to control the device manually, as well as some supporting functions like firmware update.
 
 We followed the instructions on the official ODrive documentation that you can find [here](https://docs.odriverobotics.com/#downloading-and-installing-tools). Make sure that you follow the instructions correctly. 
-The problem we encountered is that we had several python version installed. You need to only have the version specified.
+The problem we encountered is that we had several python version installed. You need to only have the version specified. Since the ARM environment works only with python2 and odrivetool with python3, if you remove python2 you can't compile code for the stm32 anymore.
 ### Getting started 
 Follow the [Getting Started](https://docs.odriverobotics.com/) tutorial of the official webpage. Make sure to configure the motor with the correct values of your motor (pole pairs) that you should find in the motor's datasheet. 
 
