@@ -12,6 +12,7 @@
    * [ELEC]
      * [Servo Motors](https://github.com/ECEBORG/Eurobot/wiki/%5BFR%5D-Servo-Motors)
      * [Ultrasound Sensors](https://github.com/ECEBORG/Eurobot/wiki/%5BFR%5D-Capteurs-Ultrason)
+     * [Infra-red Sensors](https://github.com/ECEBORG/Eurobot/wiki/%5BFR%5D-Le-Sharp,-Capteur-infrarouge)
    * [MAKE]
      * [3D Modeling](https://github.com/ECEBORG/Eurobot/wiki/%5BT-MAKE-0%5D-3D-Modelisation-on-Solidworks)
      * [Laser cutting](https://github.com/ECEBORG/Eurobot/wiki/%5BT-MAKE-1%5D-Laser-cutting)
