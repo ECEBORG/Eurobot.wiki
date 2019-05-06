@@ -31,60 +31,52 @@ Voici les comment se branche ce capteur :
 
 Voici un code Arduino pour utiliser ce capteur :
 
-`/* Constantes pour les broches */`
+    /* Constantes pour les broches */
+    const byte TRIGGER_PIN = 2; // Broche TRIGGER
+    const byte ECHO_PIN = 3; // Broche ECHO
 
-`const byte TRIGGER_PIN = 2; // Broche TRIGGER`
+    /* Constantes pour le timeout */
+    const unsigned long MEASURE_TIMEOUT = 25000UL; // 25ms = ~8m à 340m/s
 
-`const byte ECHO_PIN = 3; // Broche ECHO`
+    /* Vitesse du son dans l'air en mm/us */
+    const float SOUND_SPEED = 340.0 / 1000;
 
-`/* Constantes pour le timeout */`
+    /** Fonction setup() */
+    void setup() {
 
-`const unsigned long MEASURE_TIMEOUT = 25000UL; // 25ms = ~8m à 340m/s`
+        /* Initialise le port série */
+        Serial.begin(115200);
 
-`/* Vitesse du son dans l&#39;air en mm/us */`
+        /* Initialise les broches */
+        pinMode(TRIGGER_PIN, OUTPUT);
+        digitalWrite(TRIGGER_PIN, LOW); // La broche TRIGGER doit être à LOW au repos
+        pinMode(ECHO_PIN, INPUT);
 
-`const float SOUND_SPEED = 340.0 / 1000;`
+    }
 
-`/** Fonction setup() */`
+    /** Fonction loop() */
+    void loop() {
 
-`void setup() {`
-
-`/* Initialise le port série */`
-
-`Serial.begin(115200);`
-`/* Initialise les broches */`
-
-`pinMode(TRIGGER_PIN, OUTPUT);`
-
-`digitalWrite(TRIGGER_PIN, LOW); // La broche TRIGGER doit être à LOW au repos`
-
-`pinMode(ECHO_PIN, INPUT);`
-
-`}`
-
-`/** Fonction loop() */`
-
-`void loop() {`
-`/* 1. Lance une mesure de distance en envoyant une impulsion HIGH de 10µs sur la broche TRIGGER */`
-
-`digitalWrite(TRIGGER_PIN, HIGH);`
-
-`delayMicroseconds(10);`
-
-`digitalWrite(TRIGGER_PIN, LOW);`
-
-`/* 2. Mesure le temps entre l&#39;envoi de l&#39;impulsion ultrasonique et son écho (si il existe) */`
-
-`long measure = pulseIn(ECHO_PIN, HIGH, MEASURE_TIMEOUT);`
-`/* 3. Calcul la distance à partir du temps mesuré */`
-`float distance_mm = measure / 2.0 * SOUND_SPEED;`
-`/* Affiche les résultats en mm, cm et m */`
-`Serial.print(F(&quot;Distance: &quot;));`
-`Serial.print(distance_mm);`
-`Serial.print(F(&quot;mm (&quot;));`
-`Serial.print(distance_mm / 10.0, 2);`
-`Serial.print(F(&quot;cm, &quot;));`
-`Serial.print(distance_mm / 1000.0, 2);`
-`Serial.println(F(&quot;m)&quot;));`
-
-`delay(500); }`
+        /* 1. Lance une mesure de distance en envoyant une impulsion HIGH de 10µs sur la broche TRIGGER */
+        digitalWrite(TRIGGER_PIN, HIGH);
+        delayMicroseconds(10);
+        digitalWrite(TRIGGER_PIN, LOW);
+ 
+        /* 2. Mesure le temps entre l&#39;envoi de l&#39;impulsion ultrasonique et son écho (si il existe) */
+        long measure = pulseIn(ECHO_PIN, HIGH, MEASURE_TIMEOUT);
+     
+        /* 3. Calcul la distance à partir du temps mesuré */
+        float distance_mm = measure / 2.0 * SOUND_SPEED;
+ 
+        /* Affiche les résultats en mm, cm et m */
+        Serial.print(F(&quot;Distance: &quot;));
+        Serial.print(distance_mm);
+        Serial.print(F(&quot;mm (&quot;));
+        Serial.print(distance_mm / 10.0, 2);
+        Serial.print(F(&quot;cm, &quot;));
+        Serial.print(distance_mm / 1000.0, 2);
+        Serial.println(F(&quot;m)&quot;));
+     
+        delay(500); 
+ 
+    }
